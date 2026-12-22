@@ -1,0 +1,5 @@
+*.apk
+/sites/
+/work/
+/serve_config.py
+/stop-server.ps1
