@@ -1,2 +1,41 @@
-# tv-config
-影视仓单仓配置的长期维护仓库
+# 影视仓单仓配置测试版
+
+`config.json` 是独立重写的单仓配置，供项目内的影视仓 TV 6.2.10（32 位 ARM）安装包测试。它使用 7 个标准 JSON 点播接口，不引用原「盒子迷」单仓或其 Spider JAR。`from/...` 限定各站点返回 M3U8 线路。
+
+## 电视填写的公网地址
+
+`https://yoghurt426.github.io/tv-config/config.json`
+
+这是 GitHub Pages 发布的固定地址。仓库：[yoghurt426/tv-config](https://github.com/yoghurt426/tv-config)。以后在仓库的 `main` 分支更新 `config.json`，同一个网址会随 Pages 重新部署而更新；电脑关机不影响访问。首次发布和后续更新可能需要等待部署完成。
+
+之前的测试地址 `https://tv-config-7f49a2.independentbraid1024.chatgpt.site/config.json` 仍是旧版本快照，更新 GitHub 仓库不会自动同步它。
+
+## 长期维护
+
+在 GitHub 仓库打开 `config.json`，点铅笔图标编辑，修改后点 **Commit changes** 提交到 `main` 分支。建议每次只增删少量接口，先确认其目录、详情、搜索和播放清单，再到电视上实测。接口失效时可以先移除对应的 `sites` 项，避免影响日常使用。不要把 APK、私人账号、访问令牌或密码上传到公开仓库。
+
+## 已完成的检查
+
+- 配置文件符合 JSON 语法，7 个站点的 `key` 不重复。
+- 制作时从当前电脑网络访问 7 个接口，均能返回目录和样本影片详情。
+- 各接口的样本影片均返回了 M3U8 线路，抽查的播放清单均返回 `#EXTM3U`。
+- 如意、红牛、厂长的搜索请求返回了匹配结果。非凡、樱花、无尽的搜索请求返回 403，索尼返回「暂不支持搜索」；后四个站点关闭了搜索开关，仍可尝试从目录浏览。
+
+这些检查仅覆盖各站点的一个样本。电视端能否导入、每部影片能否播放、电视网络能否访问相同域名，还需要实测。第三方接口和播放地址可能变化。
+
+## 在电视上试用
+
+1. 先在影视仓里记下目前的配置地址，以便随时切回。
+2. 在影视仓「设置 → 配置地址」填入上面的公网地址并加载。电脑上的 `C:\...` 文件路径不能直接填进电视。若应用支持本地文件导入，也可以尝试导入 `config.json`。
+3. 先测试能否显示 7 个站点，再逐站检查目录、搜索和播放。
+
+若公网地址暂时无法从电视访问，也可在本文件夹打开 PowerShell，运行 `python .\serve_config.py`，在电视中填入 `http://<电脑局域网IP>:8765/config.json`。这个小服务只提供 `config.json`，不会共享项目文件夹里的 APK 和其他文件。电脑和电视需要处于同一局域网，电脑要保持开机且服务正在运行。
+
+## 格式与接口参考
+
+- [TVBoxOS 配置结构](https://github.com/q215613905/TVBoxOS)
+- [苹果 CMS Provide 接口参数说明](https://docs.mac-cms.com/cms/cms-api)
+- [公开 TVBox 配置示例](https://github.com/jiusanzhou/tvbox/blob/main/tvbox.json)
+- [索尼资源接口说明](https://suonizy.net/help/)
+- [厂长资源接口说明](https://changzhang.tv/help/maccms8)
+- [无尽资源配置示例](https://github.com/tushen6/Tomorrow/blob/master/caiji.json)
