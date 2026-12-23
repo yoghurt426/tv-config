@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "ry_m3u8",
+      "name": "如意 · 单源诊断",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/from/rym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "parses": [],
+  "lives": [],
+  "flags": [],
+  "rules": []
+}
