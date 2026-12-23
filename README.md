@@ -10,11 +10,17 @@
 
 之前的测试地址 `https://tv-config-7f49a2.independentbraid1024.chatgpt.site/config.json` 仍是旧版本快照，更新 GitHub 仓库不会自动同步它。
 
+## 站点显示诊断
+
+用户反馈：正式配置能导入，但电视列表里只出现红牛和厂长。电脑端再次请求 7 个站点均能返回目录；这不足以证明电视端也能访问。`config-source-test.json` 保留 7 个接口，增加浏览器 User-Agent，并临时把所有站点设为可搜索、关闭快速搜索，明确设置 `hide: 0`。这份配置**只用于判断电视列表是否变化**，不表示 7 个站点都能在电视上搜索或播放。
+
+诊断地址：`https://yoghurt426.github.io/tv-config/config-source-test.json`
+
 ## 百度与夸克网盘试验版
 
 首次试验地址：`https://yoghurt426.github.io/tv-config/config-pan-test.json`。用户反馈在电视上导入后持续转圈，暂不使用。
 
-诊断版地址：`https://yoghurt426.github.io/tv-config/config-pan-retry.json`。诊断版将插件地址放在三个网盘入口各自的 `jar` 字段，不在顶层配置使用 `spider`；插件改从原作者的 GitHub Pages 获取。两种地址在电脑端下载内容的 MD5 相同。这样可以区分配置导入与进入网盘站点时的加载问题，但电视端结果尚未验证。
+诊断版地址：`https://yoghurt426.github.io/tv-config/config-pan-retry.json`。诊断版将插件地址放在三个网盘入口各自的 `jar` 字段，不在顶层配置使用 `spider`；插件改从原作者的 GitHub Pages 获取。两种地址在电脑端下载内容的 MD5 相同。用户反馈这份诊断版在电视上仍无法进入首页，故暂不使用。插件是否不兼容、访问失败或另有原因尚未确定。
 
 这份配置保留原有 7 个点播站点，另外添加「网盘登录与设置」「我的夸克网盘」「我的百度网盘」三个入口。**正式地址 `config.json` 没有改变。** 这三个入口用于浏览和播放自己网盘账号中的文件；它们不是百度、夸克分享资源的全网搜索接口。
 
