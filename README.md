@@ -2,7 +2,7 @@
 
 `config.json` 是独立重写的单仓配置，供项目内的影视仓 TV 6.2.10（32 位 ARM）安装包测试。它使用 7 个标准 JSON 点播接口，不引用原「盒子迷」单仓或其 Spider JAR。`from/...` 限定各站点返回 M3U8 线路。
 
-项目文件夹现也保留用户提供的 `影视仓-TV6.2.19-32位-armv7.apk`。安装包内部声明 `versionName=6.2.19`、`versionCode=205`，与旧版 6.2.10 使用相同包名 `com.huawei.himovceie` 和相同签名证书，包含 `armeabi-v7a` 原生库；ZIP 完整性检查通过。新版 SHA-256：`F83AC1FED586C26F3A1242EE30E16E48D6C294D30EB42C7E9FB5EE9FFF9C105A`。用户称它是前一天更新的最新版本；发布来源和日期未能独立核实，也尚未在电视上测试前述配置问题。
+项目文件夹现也保留用户提供的 `影视仓-TV6.2.19-32位-armv7.apk`。安装包内部声明 `versionName=6.2.19`、`versionCode=205`，与旧版 6.2.10 使用相同包名 `com.huawei.himovceie` 和相同的 `META-INF` 签名证书，包含 `armeabi-v7a` 原生库；最低 Android API 从旧版的 24 变为 23。ZIP 完整性检查通过。新版 SHA-256：`F83AC1FED586C26F3A1242EE30E16E48D6C294D30EB42C7E9FB5EE9FFF9C105A`。用户称它是前一天更新的最新版本；发布来源和日期未能独立核实，也尚未在电视上测试前述配置问题。
 
 ## 电视填写的公网地址
 
