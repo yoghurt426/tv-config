@@ -20,6 +20,8 @@
 
 诊断地址：`https://yoghurt426.github.io/tv-config/config-source-test.json`
 
+下一步单源诊断：`https://yoghurt426.github.io/tv-config/config-search-ry-test.json` 只包含如意一个点播站点，开启搜索并设置浏览器 User-Agent，不包含网盘插件。用于在电视端搜索「西游记」：若有结果，则如意接口本身至少可在电视端被搜索，应继续排查聚合搜索；若无结果，则应检查电视访问或影视仓与如意接口的兼容性。电脑端同一接口以该片名可返回搜索结果。测试后切回正式配置。
+
 ## 百度与夸克网盘试验版
 
 首次试验地址：`https://yoghurt426.github.io/tv-config/config-pan-test.json`。用户反馈在电视上导入后持续转圈，暂不使用。
