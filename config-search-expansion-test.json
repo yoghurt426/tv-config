@@ -1,0 +1,62 @@
+{
+  "sites": [
+    {
+      "key": "hn_m3u8",
+      "name": "红牛 · M3U8",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod/from/hnm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cz_m3u8",
+      "name": "厂长 · M3U8",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ik_m3u8",
+      "name": "爱坤 · M3U8（测试）",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "jy_m3u8",
+      "name": "金鹰 · M3U8（测试）",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/from/jinyingm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "md_m3u8",
+      "name": "魔都 · M3U8（测试）",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/from/modum3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "parses": [],
+  "lives": [],
+  "flags": [],
+  "rules": []
+}
