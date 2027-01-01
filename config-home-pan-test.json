@@ -2,174 +2,43 @@
   "sites": [
     {
       "key": "douban_home_test",
-      "name": "豆瓣首页（标签测试）",
+      "name": "豆瓣首页",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
       "quickSearch": 0
     },
     {
-      "key": "ff_m3u8",
-      "name": "非凡 · M3U8",
-      "type": 1,
-      "api": "https://cj.ffzyapi.com/api.php/provide/vod/from/ffm3u8",
+      "key": "pan_quark",
+      "name": "夸克网盘",
+      "type": 3,
+      "api": "csp_PanQuark",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "ry_m3u8",
-      "name": "如意 · M3U8",
-      "type": 1,
-      "api": "https://cj.rycjapi.com/api.php/provide/vod/from/rym3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "hn_m3u8",
-      "name": "红牛 · M3U8",
-      "type": 1,
-      "api": "https://www.hongniuzy3.com/api.php/provide/vod/from/hnm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "jy_m3u8",
-      "name": "金鹰 · M3U8",
-      "type": 1,
-      "api": "https://jyzyapi.com/api.php/provide/vod/from/jinyingm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list",
+        "ratio": 1.433
       }
     },
     {
-      "key": "yh_m3u8",
-      "name": "樱花 · M3U8",
-      "type": 1,
-      "api": "https://api.apiyhzy.com/api.php/provide/vod/from/yhm3u8",
+      "key": "pan_baidu",
+      "name": "百度网盘",
+      "type": 3,
+      "api": "csp_PanBaidu",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "cz_m3u8",
-      "name": "厂长 · M3U8",
-      "type": 1,
-      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "sn_m3u8",
-      "name": "索尼 · M3U8",
-      "type": 1,
-      "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "wj_m3u8",
-      "name": "无尽 · M3U8",
-      "type": 1,
-      "api": "https://api.wujinapi.cc/api.php/provide/vod/from/wjm3u8",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "gs_m3u8",
-      "name": "光速 · M3U8",
-      "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "hh_m3u8",
-      "name": "豪华 · M3U8",
-      "type": 1,
-      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "lz_m3u8",
-      "name": "量子 · M3U8",
-      "type": 1,
-      "api": "https://lzzyapi.com/api.php/provide/vod/from/lzm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "bf_m3u8",
-      "name": "暴风 · M3U8",
-      "type": 1,
-      "api": "https://apibfzy.com/api.php/provide/vod/from/bfzym3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "s360_m3u8",
-      "name": "360 · M3U8",
-      "type": 1,
-      "api": "https://360zyzz.com/api.php/provide/vod/from/360zy",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "bdzy_m3u8",
-      "name": "百度资源（点播） · M3U8",
-      "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
-      }
-    },
-    {
-      "key": "uk_m3u8",
-      "name": "U酷 · M3U8",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "header": {
-        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list",
+        "ratio": 1.433
       }
     },
     {
       "key": "pan_config",
-      "name": "网盘登录与设置（测试）",
+      "name": "网盘设置",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -184,31 +53,117 @@
       "ext": ""
     },
     {
-      "key": "pan_quark",
-      "name": "我的夸克网盘（测试）",
-      "type": 3,
-      "api": "csp_PanQuark",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
+      "key": "jy_m3u8",
+      "name": "金鹰",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/from/jinyingm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
       }
     },
     {
-      "key": "pan_baidu",
-      "name": "我的百度网盘（测试）",
-      "type": 3,
-      "api": "csp_PanBaidu",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "style": {
-        "type": "list",
-        "ratio": 1.433
+      "key": "hn_m3u8",
+      "name": "红牛",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod/from/hnm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cz_m3u8",
+      "name": "厂长",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "gs_m3u8",
+      "name": "光速",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "hh_m3u8",
+      "name": "豪华",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/from/hhm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "lz_m3u8",
+      "name": "量子",
+      "type": 1,
+      "api": "https://lzzyapi.com/api.php/provide/vod/from/lzm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "bf_m3u8",
+      "name": "暴风",
+      "type": 1,
+      "api": "https://apibfzy.com/api.php/provide/vod/from/bfzym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "s360_m3u8",
+      "name": "360",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/from/360zy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "bdzy_m3u8",
+      "name": "百度资源",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "uk_m3u8",
+      "name": "U酷",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
       }
     }
   ],
