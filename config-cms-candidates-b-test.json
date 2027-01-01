@@ -1,0 +1,74 @@
+{
+  "sites": [
+    {
+      "key": "hn_m3u8",
+      "name": "红牛 · M3U8",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod/from/hnm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jy_m3u8",
+      "name": "金鹰 · M3U8",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/from/jinyingm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "cz_m3u8",
+      "name": "厂长 · M3U8",
+      "type": 1,
+      "api": "https://api.changzhang.tv/api.php/provide/vod/from/changzhangm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "s360_m3u8",
+      "name": "360 · 候选测试",
+      "type": 1,
+      "api": "https://360zyzz.com/api.php/provide/vod/from/360zy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "bdzy_m3u8",
+      "name": "百度资源（点播） · 候选测试",
+      "type": 1,
+      "api": "https://api.apibdzy.com/api.php/provide/vod/from/dbm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    },
+    {
+      "key": "uk_m3u8",
+      "name": "U酷 · 候选测试",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "header": {
+        "User-Agent": "Mozilla/5.0 (Linux; Android 9; TV) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "parses": [],
+  "lives": [],
+  "flags": [],
+  "rules": []
+}
