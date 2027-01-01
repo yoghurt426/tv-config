@@ -18,8 +18,8 @@
       "filterable": 0,
       "changeable": 0,
       "style": {
-        "type": "list",
-        "ratio": 1.433
+        "type": "rect",
+        "ratio": 1
       }
     },
     {
@@ -32,8 +32,8 @@
       "filterable": 0,
       "changeable": 0,
       "style": {
-        "type": "list",
-        "ratio": 1.433
+        "type": "rect",
+        "ratio": 1
       }
     },
     {
